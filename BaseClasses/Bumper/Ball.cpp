@@ -16,6 +16,7 @@ Ball::Ball(const char* n, Vector2 pos, float rad, float m, float hp, float atk, 
 void Ball::OnBumperHit(Bumper& bumper, bool fromAbove)
 {
     if (skillCharge < skillCost) skillCharge++;
+    hitBumper = true;
 }
 
 void Ball::TryUseSkill(World& world)
@@ -24,6 +25,7 @@ void Ball::TryUseSkill(World& world)
     skillCharge = 0;
     effectTimer = 0.4f;
     UseSkill(world);
+    useSkill = true;
 }
 
 void Ball::TakeDamage(float amount)
@@ -36,12 +38,14 @@ void Ball::TakeDamage(float amount)
         health = 0;
         isActive = false;
     }
+    getDamaged = true;
 }
 
 void Ball::Heal(float amount)
 {
     if (!isActive) return;
     health = fminf(health + amount, maxHealth);
+    getHealed = true;
 }
 
 void Ball::Reset()

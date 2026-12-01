@@ -51,6 +51,12 @@ public:
     int lastEventId = 0;          // last head-hit this follower already replayed
     std::vector<HitEvent> hitLog; // bumper/floor hits made this step (filled by Bumper / Floor)
 
+    // For sound effects tracking
+    bool hitBumper = false;
+    bool useSkill = false;
+    bool getDamaged = false;
+    bool getHealed = false;
+
     Ball(const char* n, Vector2 pos, float rad, float m, float hp, float atk, int cost, Color c, Texture2D tex);
 
     // ---- hooks for characters ----
