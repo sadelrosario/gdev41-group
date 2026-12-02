@@ -6,7 +6,7 @@
 const float BOB_SIZE = 75.0f/2.0f;
 
 Bob::Bob(Vector2 pos, Texture2D texture)
-    : Ball("Bob", pos, BOB_SIZE, 1.0f, 70.0f, 14.0f, 4, Color{180, 100, 255, 255}, texture)
+    : Ball("Bob", pos, BOB_SIZE, 1.0f, 70.0f, 7.0f, 4, Color{180, 100, 255, 255}, texture)
 {
 }
 

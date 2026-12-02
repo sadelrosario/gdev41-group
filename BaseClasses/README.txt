@@ -17,6 +17,10 @@ together, carrying their chains together and defeating the police that comes in 
 As criminal gamblers, Alice and Bob's strategy is remniscent of their gambling days
 on the pinball machine.
 
+Alice: ATK = 4  | HP = 80
+Bob:   ATK = 7  | HP = 70
+Chain: ATK = 10 | HP = 120
+
 CONTROLS
 A or LEFT_ARROW : left flipper
 D or RIGHT_ARROW : right flipper

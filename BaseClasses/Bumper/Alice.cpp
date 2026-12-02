@@ -4,7 +4,7 @@
 const float ALICE_SIZE = 75.0f/2.0f;
 
 Alice::Alice(Vector2 pos, Texture2D texture)
-    : Ball("Alice", pos, ALICE_SIZE, 1.0f, 80.0f, 8.0f, 4, Color{120, 230, 140, 255}, texture)
+    : Ball("Alice", pos, ALICE_SIZE, 1.0f, 80.0f, 4.0f, 4, Color{120, 230, 140, 255}, texture)
 {
 }
 

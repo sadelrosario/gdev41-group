@@ -16,3 +16,17 @@ public:
     float restitution;
     Color color;
 };
+
+class DiagonalWall : public GameObject
+{
+public:
+    DiagonalWall(Vector2 start, Vector2 end, float thickness, Color c);
+
+    int CollideBall(Ball& ball) override;
+    void Draw() override;
+
+    Vector2 endPosition;
+    float thickness;
+    float restitution;
+    Color color;
+};
